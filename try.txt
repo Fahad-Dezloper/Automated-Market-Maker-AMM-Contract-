@@ -1,0 +1,13 @@
+liquidity pool
+
+a - b
+
+a replaces with b
+
+b replaces with a
+
+
+-- steps to create
+
+- create a liquidity pool
+- swap functionality
